@@ -1,4 +1,4 @@
-package xyz.kongjing.prerect.util;
+package xyz.kongjing.techmomo.util;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;

@@ -1,4 +1,4 @@
-package xyz.kongjing.prerect.util;
+package xyz.kongjing.techmomo.util;
 
 import android.content.Context;
 
@@ -23,9 +23,9 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-import xyz.kongjing.prerect.model.NewsItem;
-import xyz.kongjing.prerect.translate.LocalLLM;
-import xyz.kongjing.prerect.translate.Translator;
+import xyz.kongjing.techmomo.model.NewsItem;
+import xyz.kongjing.techmomo.translate.LocalLLM;
+import xyz.kongjing.techmomo.translate.Translator;
 
 /**
  * 早报生成器:优先把当天要闻交给免费无 key 的 AI 接口(Pollinations OpenAI 兼容 POST),

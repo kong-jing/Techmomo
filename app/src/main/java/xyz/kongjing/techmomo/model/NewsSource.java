@@ -1,6 +1,6 @@
-package xyz.kongjing.prerect.model;
+package xyz.kongjing.techmomo.model;
 
-import xyz.kongjing.prerect.util.ListParser;
+import xyz.kongjing.techmomo.util.ListParser;
 
 /**
  * 一个可切换的新闻源:列表页地址 + 对应解析器 + 源语言(供翻译链使用)。

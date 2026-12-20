@@ -1,4 +1,4 @@
-package xyz.kongjing.prerect.util;
+package xyz.kongjing.techmomo.util;
 
 import android.content.Context;
 import androidx.appcompat.app.AppCompatDelegate;

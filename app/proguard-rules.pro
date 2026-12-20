@@ -17,6 +17,6 @@
 #}
 
 # 端侧推理:JNI 按方法名查找 native 实现,不能被混淆
--keepclasseswithmembernames class xyz.kongjing.prerect.translate.LocalLLM {
+-keepclasseswithmembernames class xyz.kongjing.techmomo.translate.LocalLLM {
     native <methods>;
 }

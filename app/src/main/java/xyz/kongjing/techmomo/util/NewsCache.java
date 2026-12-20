@@ -1,4 +1,4 @@
-package xyz.kongjing.prerect.util;
+package xyz.kongjing.techmomo.util;
 
 import android.content.Context;
 
@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-import xyz.kongjing.prerect.model.NewsItem;
+import xyz.kongjing.techmomo.model.NewsItem;
 
 /**
  * 新闻列表磁盘缓存:冷启动先渲染上次内容(秒开),网络刷新成功后异步覆盖。

@@ -1,4 +1,4 @@
-package xyz.kongjing.prerect.util;
+package xyz.kongjing.techmomo.util;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -6,7 +6,7 @@ import android.content.SharedPreferences;
 import java.util.ArrayList;
 import java.util.List;
 
-import xyz.kongjing.prerect.model.NewsSource;
+import xyz.kongjing.techmomo.model.NewsSource;
 
 /**
  * 全部可选新闻源与"当前源"的存取(SharedPreferences ui/news_source,记忆在本地)。

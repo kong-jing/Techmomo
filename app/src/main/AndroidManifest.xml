@@ -11,7 +11,7 @@
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
         <activity
-            android:name="xyz.kongjing.prerect.activity.NewsActivity"
+            android:name="xyz.kongjing.techmomo.activity.NewsActivity"
             android:exported="true"
             android:launchMode="singleTask"
             android:configChanges="orientation|keyboardHidden|screenSize">
@@ -22,10 +22,10 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="xyz.kongjing.prerect.activity.ArticleActivity"
+            android:name="xyz.kongjing.techmomo.activity.ArticleActivity"
             android:configChanges="orientation|keyboardHidden|screenSize" />
         <activity
-            android:name="xyz.kongjing.prerect.activity.MorningBriefingActivity"
+            android:name="xyz.kongjing.techmomo.activity.MorningBriefingActivity"
             android:configChanges="orientation|keyboardHidden|screenSize" />
     </application>
 

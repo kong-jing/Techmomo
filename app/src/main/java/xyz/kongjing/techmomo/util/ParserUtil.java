@@ -1,4 +1,4 @@
-package xyz.kongjing.prerect.util;
+package xyz.kongjing.techmomo.util;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;

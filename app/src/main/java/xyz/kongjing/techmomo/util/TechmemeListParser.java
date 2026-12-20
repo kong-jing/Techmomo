@@ -1,11 +1,11 @@
-package xyz.kongjing.prerect.util;
+package xyz.kongjing.techmomo.util;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-import xyz.kongjing.prerect.model.NewsItem;
+import xyz.kongjing.techmomo.model.NewsItem;
 
 /**
  * 解析 techmeme.com/m 列表页 HTML,提取每条新闻的标题、链接、来源和时间。

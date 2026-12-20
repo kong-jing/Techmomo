@@ -1,8 +1,8 @@
-package xyz.kongjing.prerect.util;
+package xyz.kongjing.techmomo.util;
 
 import java.util.List;
 
-import xyz.kongjing.prerect.model.NewsItem;
+import xyz.kongjing.techmomo.model.NewsItem;
 
 /**
  * 新闻源列表解析器的统一接口:输入列表页 HTML(或 feed XML),输出新闻条目。

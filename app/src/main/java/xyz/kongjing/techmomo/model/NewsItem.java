@@ -1,4 +1,4 @@
-package xyz.kongjing.prerect.model;
+package xyz.kongjing.techmomo.model;
 
 /**
  * Techmeme 列表里的一条新闻。
