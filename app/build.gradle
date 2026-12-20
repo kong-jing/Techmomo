@@ -7,12 +7,12 @@ if (project.hasProperty('llamaDir')) {
 }
 
 android {
-    namespace 'com.kongjing.techmomo'
+    namespace 'com.kong.techmomo'
     compileSdk 34
     buildToolsVersion '35.0.0'
 
     defaultConfig {
-        applicationId "com.kongjing.techmomo"
+        applicationId "com.kong.techmomo"
         minSdk 21
         targetSdk 34
         versionCode 4

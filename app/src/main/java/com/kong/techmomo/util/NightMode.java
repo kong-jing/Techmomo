@@ -1,4 +1,4 @@
-package com.kongjing.techmomo.util;
+package com.kong.techmomo.util;
 
 import android.content.Context;
 import androidx.appcompat.app.AppCompatDelegate;

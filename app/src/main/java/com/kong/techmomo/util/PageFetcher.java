@@ -1,4 +1,4 @@
-package com.kongjing.techmomo.util;
+package com.kong.techmomo.util;
 
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;

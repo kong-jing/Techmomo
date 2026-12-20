@@ -1,4 +1,4 @@
-package com.kongjing.techmomo.translate;
+package com.kong.techmomo.translate;
 
 import org.json.JSONArray;
 import org.json.JSONObject;

@@ -1,6 +1,6 @@
-package com.kongjing.techmomo.model;
+package com.kong.techmomo.model;
 
-import com.kongjing.techmomo.util.ListParser;
+import com.kong.techmomo.util.ListParser;
 
 /**
  * 一个可切换的新闻源:列表页地址 + 对应解析器 + 源语言(供翻译链使用)。

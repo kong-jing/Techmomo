@@ -1,4 +1,4 @@
-package com.kongjing.techmomo.activity;
+package com.kong.techmomo.activity;
 
 import android.content.Context;
 import android.content.Intent;
@@ -27,15 +27,15 @@ import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-import com.kongjing.techmomo.R;
-import com.kongjing.techmomo.model.NewsItem;
-import com.kongjing.techmomo.model.NewsSource;
-import com.kongjing.techmomo.translate.LocalLLM;
-import com.kongjing.techmomo.translate.Translator;
-import com.kongjing.techmomo.util.NightMode;
-import com.kongjing.techmomo.util.NewsCache;
-import com.kongjing.techmomo.util.NewsSources;
-import com.kongjing.techmomo.util.PageFetcher;
+import com.kong.techmomo.R;
+import com.kong.techmomo.model.NewsItem;
+import com.kong.techmomo.model.NewsSource;
+import com.kong.techmomo.translate.LocalLLM;
+import com.kong.techmomo.translate.Translator;
+import com.kong.techmomo.util.NightMode;
+import com.kong.techmomo.util.NewsCache;
+import com.kong.techmomo.util.NewsSources;
+import com.kong.techmomo.util.PageFetcher;
 
 /**
  * 原生展示 Techmeme 新闻列表(不用 WebView):后台抓取 techmeme.com/m 的 HTML,

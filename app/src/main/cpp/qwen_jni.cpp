@@ -77,7 +77,7 @@ void unloadAll() {
 } // namespace
 
 extern "C" JNIEXPORT jboolean JNICALL
-Java_com_kongjing_techmomo_translate_LocalLLM_nativeLoad(
+Java_com_kong_techmomo_translate_LocalLLM_nativeLoad(
         JNIEnv *env, jclass, jstring jPath, jint nCtx, jint nThreads) {
     const char *path = env->GetStringUTFChars(jPath, nullptr);
     std::string modelPath(path ? path : "");
@@ -129,7 +129,7 @@ Java_com_kongjing_techmomo_translate_LocalLLM_nativeLoad(
 }
 
 extern "C" JNIEXPORT jstring JNICALL
-Java_com_kongjing_techmomo_translate_LocalLLM_nativeRun(
+Java_com_kong_techmomo_translate_LocalLLM_nativeRun(
         JNIEnv *env, jclass, jstring jSystem, jstring jUser, jint jMaxTokens) {
     if (!g_model || !g_ctx || !g_sampler) {
         return nullptr;
@@ -201,7 +201,7 @@ Java_com_kongjing_techmomo_translate_LocalLLM_nativeRun(
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_com_kongjing_techmomo_translate_LocalLLM_nativeUnload(JNIEnv *, jclass) {
+Java_com_kong_techmomo_translate_LocalLLM_nativeUnload(JNIEnv *, jclass) {
     unloadAll();
     llama_backend_free();
 }

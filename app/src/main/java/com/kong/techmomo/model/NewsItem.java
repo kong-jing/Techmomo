@@ -1,4 +1,4 @@
-package com.kongjing.techmomo.model;
+package com.kong.techmomo.model;
 
 /**
  * Techmeme 列表里的一条新闻。

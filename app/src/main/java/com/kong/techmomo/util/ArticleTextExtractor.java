@@ -1,4 +1,4 @@
-package com.kongjing.techmomo.util;
+package com.kong.techmomo.util;
 
 import java.util.ArrayList;
 import java.util.List;

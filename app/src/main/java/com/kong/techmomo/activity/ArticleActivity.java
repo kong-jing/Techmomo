@@ -1,4 +1,4 @@
-package com.kongjing.techmomo.activity;
+package com.kong.techmomo.activity;
 
 import android.content.Context;
 import android.content.Intent;
@@ -21,12 +21,12 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.atomic.AtomicInteger;
 
 import androidx.core.content.ContextCompat;
-import com.kongjing.techmomo.util.NightMode;
-import com.kongjing.techmomo.R;
-import com.kongjing.techmomo.translate.LocalLLM;
-import com.kongjing.techmomo.translate.Translator;
-import com.kongjing.techmomo.util.ArticleTextExtractor;
-import com.kongjing.techmomo.util.PageFetcher;
+import com.kong.techmomo.util.NightMode;
+import com.kong.techmomo.R;
+import com.kong.techmomo.translate.LocalLLM;
+import com.kong.techmomo.translate.Translator;
+import com.kong.techmomo.util.ArticleTextExtractor;
+import com.kong.techmomo.util.PageFetcher;
 
 /**
  * 单篇文章页(原生,不用 WebView):后台抓取文章 HTML,启发式提取正文段落,
