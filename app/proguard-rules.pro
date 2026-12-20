@@ -15,3 +15,8 @@
 #-keepclassmembers class fqcn.of.javascript.interface.for.webview {
 #   public *;
 #}
+
+# 端侧推理:JNI 按方法名查找 native 实现,不能被混淆
+-keepclasseswithmembernames class xyz.kongjing.prerect.translate.LocalLLM {
+    native <methods>;
+}

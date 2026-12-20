@@ -3,4 +3,15 @@
     <color name="colorPrimary">#3F51B5</color>
     <color name="colorPrimaryDark">#303F9F</color>
     <color name="colorAccent">#FF4081</color>
+
+    <!-- 新闻模块编辑风配色:墨色 + 纸白 + 克制的蓝 -->
+    <color name="ink">#17181C</color>
+    <color name="inkSecondary">#2B2C31</color>
+    <color name="inkTertiary">#8A8B92</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="canvas">#F4F5F7</color>
+    <color name="hairline">#E9EAEE</color>
+    <color name="accentBlue">#2E5AAC</color>
+    <color name="translateText">#23614A</color>
+    <color name="translateBg">#EFF5F0</color>
 </resources>

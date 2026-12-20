@@ -1,52 +1,66 @@
 apply plugin: 'com.android.application'
 
+// llama.cpp 源码目录:默认仓库同级的 ../llama.cpp(不进 git),可用 -PllamaDir=其他路径 覆盖
+def llamaSrc = rootProject.file('../llama.cpp').absolutePath
+if (project.hasProperty('llamaDir')) {
+    llamaSrc = project.property('llamaDir')
+}
+
 android {
-    compileSdkVersion rootProject.ext.android.compileSdkVersion
-    buildToolsVersion rootProject.ext.android.buildToolsVersion
+    namespace 'xyz.kongjing.prerect'
+    compileSdk 34
+    buildToolsVersion '35.0.0'
 
     defaultConfig {
         applicationId "xyz.kongjing.prerect"
-        minSdkVersion rootProject.ext.android.minSdkVersion
-        targetSdkVersion rootProject.ext.android.targetSdkVersion
-        versionCode rootProject.ext.android.versionCode
-        versionName rootProject.ext.android.versionName
+        minSdk 21
+        targetSdk 34
+        versionCode 4
+        versionName "2.2"
+
+        ndkVersion '27.2.12479018'
         externalNativeBuild {
             cmake {
-                arguments '-DANDROID_TOOLCHAIN=clang'
-                cppFlags "-frtti -fexceptions"
+                // -O2:debug 构建默认 -O0,ggml 无优化时推理慢 5-10 倍,模拟器调试没法看
+                cppFlags "-O2"
+                arguments "-DLLAMA_SRC=" + llamaSrc.replace('\\', '/'),
+                          "-DANDROID_STL=c++_static",
+                          "-DBUILD_SHARED_LIBS=OFF", // llama 静态链进 qwen_jni,每 ABI 只出一个 .so
+                          // ggml 在 Android 平台默认禁用全部 x86 指令集(兼容老模拟器),导致
+                          // x86_64 模拟器上推理慢 20 倍;这里显式打开,只影响模拟器调试,arm64 不受影响
+                          "-DGGML_AVX=ON", "-DGGML_AVX2=ON", "-DGGML_FMA=ON", "-DGGML_SSE42=ON"
+                // 不含 armeabi-v7a:fp16 内联函数编不过,且装得下 1.2GB 模型的设备都是 arm64;
+                // v7a 设备装包后 loadLibrary 失败会被捕获,自动退化为纯在线模式
+                abiFilters 'arm64-v8a', 'x86_64'
             }
         }
-//        ndk{
-//            abiFilter 'armeabi-v7a', 'arm64-v8a'
-//        }
     }
 
-//    externalNativeBuild {
-//        cmake {
-//            path "src/main/cpp/CMakeLists.txt"
-//        }
-//
-//    }
+    externalNativeBuild {
+        cmake {
+            path "src/main/cpp/CMakeLists.txt"
+            version "3.22.1"
+        }
+    }
 
     buildTypes {
         release {
-            minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.debug // 本地分发的 release 包直接用 debug 签名,可安装
         }
     }
 
-    sourceSets {
-        main {
-            jniLibs.srcDirs = ['libs']
-        }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
     }
-
 }
 
-
-
 dependencies {
-    compile fileTree(dir: 'libs', include: ['*.jar'])
-    testCompile 'junit:junit:4.12'
-    compile rootProject.ext.dependencies.appcompatV7
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+    implementation 'androidx.drawerlayout:drawerlayout:1.2.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
 }

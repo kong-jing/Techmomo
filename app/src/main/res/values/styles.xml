@@ -1,11 +1,15 @@
 <resources>
 
-    <!-- Base application theme. -->
-    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
-        <!-- Customize your theme here. -->
+    <!-- AppTheme:DayNight 支持日/夜切换;minSdk 21,状态栏属性直接写在这里即可 -->
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
         <item name="colorPrimary">@color/colorPrimary</item>
-        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorPrimaryDark">@color/paper</item>
         <item name="colorAccent">@color/colorAccent</item>
+        <!-- 沉浸式状态栏,与页头同色;夜间由 values-night 色板自动变暗 -->
+        <item name="android:statusBarColor">@color/paper</item>
+        <!-- 全局衬线阅读字体(android: 给 API 26+,app: 经 AppCompat 兼容) -->
+        <item name="android:fontFamily">@font/editorial_serif</item>
+        <item name="fontFamily">@font/editorial_serif</item>
     </style>
 
 </resources>

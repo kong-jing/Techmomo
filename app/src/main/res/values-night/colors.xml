@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 夜间模式色板:同样的语义色,深色表面 + 提亮文字,绿色/蓝色相应提亮保证对比度 -->
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#8FB0F0</color>
+
+    <color name="ink">#E8E9EB</color>          <!-- 主文字(亮) -->
+    <color name="inkSecondary">#C9CACD</color> <!-- 次级文字 -->
+    <color name="inkTertiary">#7E7F86</color>  <!-- 辅助文字(来源/时间) -->
+    <color name="paper">#1B1C21</color>        <!-- 表面:页头/卡片/正文底 -->
+    <color name="canvas">#121317</color>       <!-- 列表页背景 -->
+    <color name="hairline">#2A2B31</color>     <!-- 分隔线 -->
+    <color name="accentBlue">#8FB0F0</color>   <!-- 动作/链接 -->
+    <color name="translateText">#82C7A3</color><!-- 翻译文字 -->
+    <color name="translateBg">#1E2C25</color>  <!-- 翻译条底色 -->
+</resources>

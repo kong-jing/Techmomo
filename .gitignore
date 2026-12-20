@@ -7,3 +7,14 @@
 /build
 /captures
 /app/.externalNativeBuild/
+/app/.cxx/
+
+# 本地临时产物(字体/图标生成过程的中间文件与大压缩包)
+/shssc.tgz
+/projectFilesBackup/
+/jstree.json
+/s2.json
+/sc.json
+/search.json
+/shs.json
+/vf.json
