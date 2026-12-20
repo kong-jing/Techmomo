@@ -49,8 +49,8 @@ gradle assembleRelease
 
 ```bash
 MSYS_NO_PATHCONV=1 adb push C:/path/model.gguf /data/local/tmp/
-adb shell run-as xyz.kongjing.techmomo mkdir -p files/models
-adb shell run-as xyz.kongjing.techmomo cp /data/local/tmp/model.gguf files/models/
+adb shell run-as com.kongjing.techmomo mkdir -p files/models
+adb shell run-as com.kongjing.techmomo cp /data/local/tmp/model.gguf files/models/
 ```
 
 - 支持 ABI：`arm64-v8a`、`x86_64`
@@ -60,7 +60,7 @@ adb shell run-as xyz.kongjing.techmomo cp /data/local/tmp/model.gguf files/model
 ## 项目结构
 
 ```
-app/src/main/java/xyz/kongjing/techmomo/
+app/src/main/java/com/kongjing/techmomo/
 ├── activity/     NewsActivity（列表）、ArticleActivity（阅读）、MorningBriefingActivity（早报）
 ├── model/        NewsItem、NewsSource
 ├── translate/    Translator（在线翻译链）、LocalLLM（端侧 JNI 封装）

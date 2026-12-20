@@ -1,4 +1,4 @@
-package xyz.kongjing.techmomo.activity;
+package com.kongjing.techmomo.activity;
 
 import android.content.Context;
 import android.content.Intent;
@@ -27,14 +27,14 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.AppCompatTextView;
 import androidx.core.content.ContextCompat;
 
-import xyz.kongjing.techmomo.R;
-import xyz.kongjing.techmomo.model.NewsItem;
-import xyz.kongjing.techmomo.translate.LocalLLM;
-import xyz.kongjing.techmomo.translate.Translator;
-import xyz.kongjing.techmomo.util.BriefingGenerator;
-import xyz.kongjing.techmomo.util.NightMode;
-import xyz.kongjing.techmomo.util.NewsCache;
-import xyz.kongjing.techmomo.util.NewsSources;
+import com.kongjing.techmomo.R;
+import com.kongjing.techmomo.model.NewsItem;
+import com.kongjing.techmomo.translate.LocalLLM;
+import com.kongjing.techmomo.translate.Translator;
+import com.kongjing.techmomo.util.BriefingGenerator;
+import com.kongjing.techmomo.util.NightMode;
+import com.kongjing.techmomo.util.NewsCache;
+import com.kongjing.techmomo.util.NewsSources;
 
 /**
  * 每日早报页:把当天要闻交给免费 AI 接口整理成中文早报(【头条】点评/【要点】清单/

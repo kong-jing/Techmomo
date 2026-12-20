@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Android news-reader app (workspace folder "Techmomo"; originally PreRect / CameraPreview). Package: `xyz.kongjing.techmomo`.
+Android news-reader app (workspace folder "Techmomo"; originally PreRect / CameraPreview). Package: `com.kongjing.techmomo`.
 The face-detection feature was removed (2026-09). The app opens straight into a native (no
 WebView) Techmeme news reader: `NewsActivity` (launcher) parses the techmeme.com/m list HTML,
 `ArticleActivity` loads one article at a time and translates the title + paragraphs to Chinese
@@ -73,7 +73,7 @@ briefing generation — with no model file present it stays dormant and everythi
   for the trend line, footnoted "(AI 接口暂不可用,以上由本地引擎整理分析)". All three share the
   【头条】/【要点】/【趋势】 structure. Result is cached per-day
   (`files/briefing_YYYY-MM-DD.txt`, tmp+rename) so the day's briefing renders instantly on
-  re-entry; delete the file (install the debug APK and `adb shell run-as xyz.kongjing.techmomo rm
+  re-entry; delete the file (install the debug APK and `adb shell run-as com.kongjing.techmomo rm
   files/briefing_...`) to force regeneration. Header "播报" toggles system
   `android.speech.tts.TextToSpeech` (lazy init, `Locale.SIMPLIFIED_CHINESE`, utterance id
   "briefing"); 播报/停止 state flips via `UtteranceProgressListener`. TTS hardening (after a
@@ -102,7 +102,7 @@ briefing generation — with no model file present it stays dormant and everythi
   `qwen_jni.cpp`; `<think>…</think>` is stripped Java-side; `complete()` is synchronized
   (single-flight — title pool and briefing queue on the same lock). Model placement from CLI:
   `MSYS_NO_PATHCONV=1 adb push C:/path/model.gguf /data/local/tmp/` then
-  `adb shell run-as xyz.kongjing.techmomo cp /data/local/tmp/model.gguf files/models/` (Git Bash
+  `adb shell run-as com.kongjing.techmomo cp /data/local/tmp/model.gguf files/models/` (Git Bash
   mangles /data paths without the env var, but local paths must stay Windows-style). Qwen3-1.7B
   Q4_K_M ≈1.22GB (bartowski HF repo via hf-mirror.com; official Qwen repo only ships Q8_0).
   Speeds seen: model load 3.6-5.2s; x86_64 emulator (2 vCPU) ≈2 t/s → ~100-token briefing ≈90-200s;

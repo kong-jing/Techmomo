@@ -1,4 +1,4 @@
-package xyz.kongjing.techmomo.util;
+package com.kongjing.techmomo.util;
 
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -7,7 +7,7 @@ import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-import xyz.kongjing.techmomo.model.NewsItem;
+import com.kongjing.techmomo.model.NewsItem;
 
 /**
  * 通用 feed 解析器:RSS 2.0 与 Atom 两种标准格式(heise 用 Atom、golem 用 RSS,

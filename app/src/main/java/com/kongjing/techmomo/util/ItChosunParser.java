@@ -1,4 +1,4 @@
-package xyz.kongjing.techmomo.util;
+package com.kongjing.techmomo.util;
 
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -7,7 +7,7 @@ import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-import xyz.kongjing.techmomo.model.NewsItem;
+import com.kongjing.techmomo.model.NewsItem;
 
 /**
  * 解析 it.chosun.com 首页 HTML:每条是
